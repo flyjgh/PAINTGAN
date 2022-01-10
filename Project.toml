@@ -1,0 +1,4 @@
+name = "PAINTGAN"
+uuid = "b3a6d7e3-157a-4f47-8728-115f6cb44180"
+authors = ["flyjgh <doctorzwei@gmail.com>"]
+version = "0.1.0"
